@@ -1,5 +1,32 @@
 # StudentHub — Student Mark Management System
 
+#output
+
+
+
+https://github.com/user-attachments/assets/30b7a6da-62e2-4786-90a8-1d197033579f
+
+
+https://github.com/user-attachments/assets/9463f54e-dc6c-4cde-a9c9-cc95cdeea4c6
+
+
+
+https://github.com/user-attachments/assets/53b2e0e1-63d6-4bb4-9e83-db2995c9ce6c
+
+
+https://github.com/user-attachments/assets/17fbe90f-4585-447c-9e55-c89ab13784c2
+
+
+https://github.com/user-attachments/assets/40bb24b9-16cb-4e83-a5cc-4e0dcd1fb885
+
+
+https://github.com/user-attachments/assets/97b34ff0-2e92-4ca5-8035-407a4e94ea01
+
+
+https://github.com/user-attachments/assets/9c061ee1-4a0a-4a1b-908e-02580e24a7a4
+
+
+
 A Spring Boot 3.3.5 + Java 17 application with a responsive Charcoal & Electric Blue dashboard.
 
 ## Features
@@ -22,15 +49,6 @@ A Spring Boot 3.3.5 + Java 17 application with a responsive Charcoal & Electric 
 - Maven 3.6+
 - MySQL 8 only if you choose the MySQL profile
 
-## Run in Eclipse / STS
-
-1. Extract the ZIP.
-2. Select **File → Import → Maven → Existing Maven Projects**.
-3. Choose the extracted `student-mark-management-fixed` folder.
-4. Finish the import and allow Maven dependencies to download.
-5. Open `src/main/java/com/studentmarks/StudentMarkApplication.java`.
-6. Run it as **Java Application** or **Spring Boot App**.
-7. Open http://localhost:8080/
 
 ## Run from Windows terminal
 
@@ -99,3 +117,5 @@ The browser dashboard loads Bootstrap, Bootstrap Icons and Chart.js from public 
 The Spring Boot application and database run locally.
 
 Build execution could not be verified in the generation environment because Maven is not installed there; import with Maven in Eclipse or run `mvn spring-boot:run` on your computer.
+
+
