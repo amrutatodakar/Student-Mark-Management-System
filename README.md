@@ -1,3 +1,5 @@
+<img width="1916" height="908" alt="DashBoard" src="https://github.com/user-attachments/assets/dce970e3-80d0-4187-94d3-318492b477d2" />
+<img width="1916" height="908" alt="DashBoard" src="https://github.com/user-attachments/assets/b24dfcb2-e169-4717-99bb-21e064d8cfdd" />
 # StudentHub – Student Mark Management System
 
 A web-based Student Mark Management System developed using Java, Spring Boot and MySQL/H2 to manage student examination records, calculate grades and analyse academic performance through an interactive dashboard.
@@ -182,6 +184,7 @@ Base URL: `/api/v1/marks`
 
 ### 1. Dashboard
 ![StudentHub Dashboard](screenshots/DashBoard.png)
+<img width="1916" height="908" alt="DashBoard" src="https://github.com/user-attachments/assets/44765059-8840-4248-9eaf-cf7d7077eed4" />
 
 ### 2. Student Input Data
 ![Student Input Data](screenshots/Input_Data.png)
