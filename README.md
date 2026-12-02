@@ -175,7 +175,7 @@ Base URL: `/api/v1/marks`
 | GET | `/api/v1/marks/reports/subject?subject=Mathematics` | Filter by subject |
 | GET | `/api/v1/marks/reports/top?limit=3` | Get top-performing students |
 
-## Screenshots
+
 ## Screenshots
 
 ### Dashboard
