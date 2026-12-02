@@ -176,4 +176,19 @@ Base URL: `/api/v1/marks`
 | GET | `/api/v1/marks/reports/top?limit=3` | Get top-performing students |
 
 ## Screenshots
+## Screenshots
 
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Student Management
+![Student Management](screenshots/student-management.png)
+
+### Student Records
+![Student Records](screenshots/student-records.png)
+
+### Performance Analytics
+![Performance Analytics](screenshots/performance-analytics.png)
+
+### Reports
+![Reports](screenshots/reports.png)
