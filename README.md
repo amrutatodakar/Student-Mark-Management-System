@@ -176,19 +176,33 @@ Base URL: `/api/v1/marks`
 | GET | `/api/v1/marks/reports/top?limit=3` | Get top-performing students |
 
 
+
+
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 1. Dashboard
+![StudentHub Dashboard](screenshots/DashBoard.png)
 
-### Student Management
-![Student Management](screenshots/student-management.png)
+### 2. Student Input Data
+![Student Input Data](screenshots/Input_Data.png)
 
-### Student Records
-![Student Records](screenshots/student-records.png)
+### 3. Save Student Record
+![Save Student Record](screenshots/Save_Record.png)
 
-### Performance Analytics
-![Performance Analytics](screenshots/performance-analytics.png)
+### 4. Search Student Records
+![Search Student Records](screenshots/Search_Data.png)
 
-### Reports
-![Reports](screenshots/reports.png)
+### 5. Grade-Based Filtering
+![Grade-Based Filtering](screenshots/Grade_Based.png)
+
+### 6. Alphabetical Sorting (A–Z)
+![Alphabetical Sorting](screenshots/Alphabet_Wise(A-Z).png)
+
+### 7. Performance Analysis
+![Performance Analysis](screenshots/Performance_Analysis.png)
+
+### 8. Subject Overview
+![Subject Overview](screenshots/Subjects.png)
+
+### 9. Academic Reports
+![Academic Reports](screenshots/Report.png)
