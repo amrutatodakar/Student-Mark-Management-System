@@ -177,29 +177,3 @@ Base URL: `/api/v1/marks`
 
 ## Screenshots
 
-### Dashboard
-<!-- Add your dashboard screenshot here -->
-![StudentHub Dashboard](screenshots/dashboard.png)
-
-### Add Student
-<!-- Add your add student screenshot here -->
-![Add Student](screenshots/add-student.png)
-
-### Student Records
-<!-- Add your student records screenshot here -->
-![Student Records](screenshots/student-records.png)
-
-### Performance Analytics
-<!-- Add your analytics screenshot here -->
-![Performance Analytics](screenshots/analytics.png)
-
-### Reports
-<!-- Add your reports screenshot here -->
-![Student Reports](screenshots/reports.png)
-
-## Author
-
-StudentHub – Student Mark Management System
-
-Developed using Java, Spring Boot and modern web technologies.
-
