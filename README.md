@@ -198,26 +198,236 @@ Base URL: `/api/v1/marks`
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1912" height="902" alt="DashBord" src="https://github.com/user-attachments/assets/1ef809e1-3fc8-431e-a8ff-678e1417dccd" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### 2. Student Input Data
 ![Student Input Data](screenshots/Input_Data.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1915" height="911" alt="Input_Data" src="https://github.com/user-attachments/assets/ecaa6aa9-87e0-423e-a204-6d5c54372194" />
+
+
+
+
+
+
+
 
 ### 3. Save Student Record
 ![Save Student Record](screenshots/Save_Record.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1916" height="912" alt="Save_Record" src="https://github.com/user-attachments/assets/917dc412-299f-465f-994d-837059f967d6" />
+
+
+
 ### 4. Search Student Records
 ![Search Student Records](screenshots/Search_Data.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1917" height="912" alt="Search_Data" src="https://github.com/user-attachments/assets/e65cf2b3-37a1-4179-a091-07ff67eb7133" />
+
+
+
+
+
+
+
+
+
+
 
 ### 5. Grade-Based Filtering
 ![Grade-Based Filtering](screenshots/Grade_Based.png)
 
+
+
+
+
+
+
+
+
+
+
+<img width="1917" height="902" alt="Grade_Based" src="https://github.com/user-attachments/assets/86d6a7a4-cc09-4dce-b82a-02a635681d46" />
+
+
+
+
+
+
+
+
+
 ### 6. Alphabetical Sorting (A–Z)
 ![Alphabetical Sorting](screenshots/Alphabet_Wise(A-Z).png)
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1917" height="907" alt="Alphabet_Wise(A-Z)" src="https://github.com/user-attachments/assets/66f0b607-a8f4-4179-b306-d96c7201a4b5" />
+
+
+
+
+
+
+
 
 ### 7. Performance Analysis
 ![Performance Analysis](screenshots/Performance_Analysis.png)
 
+
+
+
+
+
+
+
+<img width="1915" height="907" alt="Performance_Analysis" src="https://github.com/user-attachments/assets/ae1d2a15-a7fe-4375-bbd3-ce61ff538e67" />
+
+
+
+
+
+
+
+
 ### 8. Subject Overview
 ![Subject Overview](screenshots/Subjects.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1916" height="907" alt="Subjects" src="https://github.com/user-attachments/assets/794bc469-bd57-46f8-af30-a4fb23e8db57" />
+
+
+
+
+
+
+
+
+
+
+
+
 ### 9. Academic Reports
 ![Academic Reports](screenshots/Report.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1916" height="912" alt="Save_Record" src="https://github.com/user-attachments/assets/c188e5dc-3062-4aff-adce-cbef7ff4fcc2" />
+
+
