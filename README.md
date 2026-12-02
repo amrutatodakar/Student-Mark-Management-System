@@ -1,121 +1,205 @@
-# StudentHub — Student Mark Management System
+# StudentHub – Student Mark Management System
 
-#output
-
-
-
-https://github.com/user-attachments/assets/30b7a6da-62e2-4786-90a8-1d197033579f
-
-
-https://github.com/user-attachments/assets/9463f54e-dc6c-4cde-a9c9-cc95cdeea4c6
-
-
-
-https://github.com/user-attachments/assets/53b2e0e1-63d6-4bb4-9e83-db2995c9ce6c
-
-
-https://github.com/user-attachments/assets/17fbe90f-4585-447c-9e55-c89ab13784c2
-
-
-https://github.com/user-attachments/assets/40bb24b9-16cb-4e83-a5cc-4e0dcd1fb885
-
-
-https://github.com/user-attachments/assets/97b34ff0-2e92-4ca5-8035-407a4e94ea01
-
-
-https://github.com/user-attachments/assets/9c061ee1-4a0a-4a1b-908e-02580e24a7a4
-
-
-
-A Spring Boot 3.3.5 + Java 17 application with a responsive Charcoal & Electric Blue dashboard.
+A web-based Student Mark Management System developed using Java, Spring Boot and MySQL/H2 to manage student examination records, calculate grades and analyse academic performance through an interactive dashboard.
 
 ## Features
 
-- Dashboard with record count, highest/lowest marks, class average, pass rate, top performers and charts.
-- Add and edit student examination records with required-field validation.
-- Automatic grade display (A+ 90–100, A 80–89, B 70–79, C 60–69, D 50–59, F 0–49).
-- Search, grade filtering, sorting, delete and CSV export.
-- Subject overview calculated from saved records.
-- Analytics, ranked results, pass/fail summaries and printable reports.
-- REST API backed by Spring Data JPA.
-- H2 default profile for a quick first run; optional MySQL profile for persistent local data.
-- Responsive layout and larger, high-visibility typography.
+- Add new student examination records.
+- View all student records.
+- Update existing student details and marks.
+- Delete student records.
+- Search students by name or subject.
+- Filter records based on grades.
+- Sort student records by marks, name and examination date.
+- Automatically calculate student grades.
+- Display highest and lowest marks.
+- Calculate overall class average.
+- Display top-performing students.
+- Visualise student performance using charts.
+- Generate subject-wise performance summaries.
+- Generate academic performance reports.
+- Export student records as CSV files.
+- Print performance reports.
+- Responsive dashboard interface.
 
-> **Data model note:** One saved row represents one student's result for one subject and exam date. The existing backend stores student name, subject, marks and exam date. The Subjects page summarizes the subjects already present in those rows; it is not a separate subject-master CRUD module.
+## Technologies Used
 
-## Requirements
+- Java 17
+- Spring Boot 3.3.5
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- H2 Database
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Bootstrap Icons
+- Chart.js
+- Maven
 
-- JDK 17 or later
-- Maven 3.6+
-- MySQL 8 only if you choose the MySQL profile
+## Project Modules
 
+**1. Dashboard**
+- Displays total student records.
+- Shows highest and lowest marks.
+- Calculates class average.
+- Displays pass percentage.
+- Shows top three performers.
+- Displays marks leaderboard and grade distribution charts.
 
-## Run from Windows terminal
+**2. Student Management**
+- Add student examination records.
+- Edit existing records.
+- Delete student records.
+- Store student name, subject, marks and examination date.
 
-Open a terminal in the project folder and run:
+**3. Student Records**
+- View all saved student records.
+- Search by student name or subject.
+- Filter records according to grades.
+- Sort records by marks, name and examination date.
+- Export records to CSV.
 
-```bash
-mvn spring-boot:run
-```
+**4. Performance Analytics**
+- Compare student marks.
+- Display student rankings.
+- Analyse grade distribution.
+- Identify top-performing students.
 
-Then open http://localhost:8080/
+**5. Subject Management**
+- Display subjects from saved examination records.
+- Calculate subject-wise average marks.
+- Display highest and lowest marks for each subject.
+- Show the number of records for each subject.
 
-## Database Configuration
+**6. Reports**
+- Generate class performance summaries.
+- Display pass and fail records.
+- Calculate pass percentage.
+- Display class average.
+- Generate grade-wise charts.
+- Print academic reports.
 
-### Default: H2 (Quick Start)
+## Grade Calculation
 
-The default profile uses an in-memory H2 database. It is suitable for trying the application without installing MySQL. Data is reset when the application stops.
+| Grade | Marks Range |
+|---|---|
+| A+ | 90–100 |
+| A | 80–89 |
+| B | 70–79 |
+| C | 60–69 |
+| D | 50–59 |
+| F | 0–49 |
 
-H2 console: http://localhost:8080/h2-console
+Pass marks are considered 40 and above for the pass percentage calculation.
 
-- JDBC URL: `jdbc:h2:mem:studentmarks`
-- Username: `sa`
-- Password: Leave blank.
+## Student Record Details
 
-### Optional: MySQL (Persistent Data)
+The system manages the following information:
 
-1. Start MySQL Server.
-2. Create database `student_marks` (the JDBC URL also requests automatic creation if permitted).
-3. Open `src/main/resources/application-mysql.properties`.
-4. Set `spring.datasource.username` and `spring.datasource.password` to your own local MySQL credentials. Do not publish real credentials.
-5. In Eclipse, open **Run Configurations → Arguments → Program arguments** and add:
+- Student ID
+- Student Name
+- Subject
+- Marks
+- Examination Date
+- Automatically calculated Grade
 
-```text
---spring.profiles.active=mysql
-```
+## Validation Rules
 
-6. Run the application and open http://localhost:8080/
+- Student name is required.
+- Student name must not exceed 100 characters.
+- Subject name is required.
+- Subject name must not exceed 50 characters.
+- Marks are required.
+- Marks must be between 0 and 100.
+- Examination date is required.
+- Only whole-number marks are accepted.
 
-## REST API Endpoints
+## Database Setup
+
+The project supports H2 Database and MySQL.
+
+**Default Database – H2**
+
+1. The application uses H2 as its default database.
+2. No separate database installation is required.
+3. Student records are stored in an in-memory database.
+4. Data is reset when the application stops.
+
+H2 Console:
+
+`http://localhost:8080/h2-console`
+
+JDBC URL:
+
+`jdbc:h2:mem:studentmarks`
+
+**Optional Database – MySQL**
+
+1. Install and start MySQL Server.
+2. Create a database named `student_marks`.
+3. Open `application-mysql.properties`.
+4. Configure your MySQL username and password.
+5. Activate the MySQL Spring profile using:
+
+`--spring.profiles.active=mysql`
+
+## How to Run
+
+1. Clone or download this repository.
+2. Extract the project.
+3. Open Eclipse IDE or Spring Tool Suite.
+4. Select File → Import → Maven → Existing Maven Projects.
+5. Select the project folder.
+6. Finish the import and wait for Maven dependencies to download.
+7. Open `StudentMarkApplication.java`.
+8. Run the application as a Spring Boot App.
+9. Open your browser and visit:
+
+`http://localhost:8080/`
+
+## API Endpoints
+
+Base URL: `/api/v1/marks`
 
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | `/api/v1/marks` | Add a record (201) |
-| GET | `/api/v1/marks` | List records |
-| GET | `/api/v1/marks/{studentId}` | Get one record |
-| PUT | `/api/v1/marks/{studentId}` | Update a record |
-| DELETE | `/api/v1/marks/{studentId}` | Delete a record (204) |
-| GET | `/api/v1/marks/reports/threshold?minMarks=40` | Threshold report |
-| GET | `/api/v1/marks/reports/subject?subject=Mathematics` | Subject report |
-| GET | `/api/v1/marks/reports/top?limit=3` | Top performers report |
+| POST | `/api/v1/marks` | Add a student record |
+| GET | `/api/v1/marks` | Get all student records |
+| GET | `/api/v1/marks/{studentId}` | Get student record by ID |
+| PUT | `/api/v1/marks/{studentId}` | Update student record |
+| DELETE | `/api/v1/marks/{studentId}` | Delete student record |
+| GET | `/api/v1/marks/reports/threshold?minMarks=40` | Filter by minimum marks |
+| GET | `/api/v1/marks/reports/subject?subject=Mathematics` | Filter by subject |
+| GET | `/api/v1/marks/reports/top?limit=3` | Get top-performing students |
 
-### Example Request Body
+## Screenshots
 
-```json
-{
-  "studentName": "Asha Rao",
-  "subject": "Mathematics",
-  "marks": 92,
-  "examDate": "2026-11-30"
-}
-```
+### Dashboard
+<!-- Add your dashboard screenshot here -->
+![StudentHub Dashboard](screenshots/dashboard.png)
 
-## Important
+### Add Student
+<!-- Add your add student screenshot here -->
+![Add Student](screenshots/add-student.png)
 
-The browser dashboard loads Bootstrap, Bootstrap Icons and Chart.js from public CDNs, so those visual libraries require an internet connection in the browser.
+### Student Records
+<!-- Add your student records screenshot here -->
+![Student Records](screenshots/student-records.png)
 
-The Spring Boot application and database run locally.
+### Performance Analytics
+<!-- Add your analytics screenshot here -->
+![Performance Analytics](screenshots/analytics.png)
 
-Build execution could not be verified in the generation environment because Maven is not installed there; import with Maven in Eclipse or run `mvn spring-boot:run` on your computer.
+### Reports
+<!-- Add your reports screenshot here -->
+![Student Reports](screenshots/reports.png)
 
+## Author
+
+StudentHub – Student Mark Management System
+
+Developed using Java, Spring Boot and modern web technologies.
 
