@@ -184,7 +184,7 @@ Base URL: `/api/v1/marks`
 ## Screenshots
 
 ### 1. Dashboard
-![StudentHub Dashboard](screenshots/DashBoard.png)
+
 
 
 
@@ -238,7 +238,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 2. Student Input Data
-![Student Input Data](screenshots/Input_Data.png)
+
 
 
 
@@ -265,7 +265,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 3. Save Student Record
-![Save Student Record](screenshots/Save_Record.png)
+
 
 
 
@@ -288,7 +288,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 4. Search Student Records
-![Search Student Records](screenshots/Search_Data.png)
+
 
 
 
@@ -316,7 +316,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 5. Grade-Based Filtering
-![Grade-Based Filtering](screenshots/Grade_Based.png)
+
 
 
 
@@ -339,7 +339,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 6. Alphabetical Sorting (A–Z)
-![Alphabetical Sorting](screenshots/Alphabet_Wise(A-Z).png)
+
 
 
 
@@ -362,7 +362,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 7. Performance Analysis
-![Performance Analysis](screenshots/Performance_Analysis.png)
+
 
 
 
@@ -381,7 +381,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 8. Subject Overview
-![Subject Overview](screenshots/Subjects.png)
+
 
 
 
@@ -410,7 +410,7 @@ Base URL: `/api/v1/marks`
 
 
 ### 9. Academic Reports
-![Academic Reports](screenshots/Report.png)
+
 
 
 
